@@ -1,0 +1,75 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ChemLab • Phòng thí nghiệm</title>
+<link rel="stylesheet" href="style.css">
+<body class="locked">
+<div id="welcome">
+<div class="ambient" aria-hidden="true">
+  <div class="floorGrid"></div>
+  <svg class="circuit" viewBox="0 0 520 440" fill="none">
+    <defs>
+      <g id="traces">
+        <path d="M-10 54H114L174 114H283L339 58H443L510 -9M-10 69H107L167 129H237M-10 89H96L151 144V226L103 274H-10M-10 297H111L171 237V190M-10 313H120L201 232V179L227 153H297L369 81H448M-10 409L72 327H128L221 234V201"/>
+        <path d="M142 -10V30L206 94H268L320 42H420L470 -8M166 -10V28L213 75H253L302 26H380"/>
+      </g>
+      <g id="nodes">
+        <circle cx="114" cy="54" r="3"/><circle cx="237" cy="129" r="4"/><circle cx="171" cy="190" r="4"/><circle cx="448" cy="81" r="4"/><circle cx="221" cy="201" r="4"/><circle cx="380" cy="26" r="4"/><circle cx="72" cy="327" r="3"/>
+      </g>
+      <g id="board">
+        <use href="#traces" stroke="currentColor" opacity=".29"/>
+        <use class="signal" href="#traces" stroke="currentColor" stroke-width="2" stroke-dasharray="4 53 19 273"/>
+        <use href="#nodes" fill="#082036" stroke="currentColor" stroke-width="1.6"/>
+        <use href="#nodes" fill="currentColor" style="filter:blur(4px)"/>
+      </g>
+      <g id="network">
+        <path stroke="currentColor" stroke-width="1.6" d="M0 96L55 64L110 96V160L55 192L0 160ZM55 64V0M110 96L165 64L220 96V160L165 192L110 160M55 192V256L110 288L165 256V192M165 256L220 288V352M220 96L275 64H355M55 256L0 288"/>
+        <g fill="currentColor"><circle cx="55" cy="64" r="6"/><circle cx="110" cy="96" r="4"/><circle cx="165" cy="192" r="7"/><circle cx="55" cy="256" r="5"/><circle cx="110" cy="288" r="4"/><circle cx="275" cy="64" r="4"/><circle cx="220" cy="96" r="5"/></g>
+      </g>
+    </defs>
+    <use href="#board"/>
+  </svg>
+  <svg class="circuit opposite" fill="none" viewBox="0 0 520 440"><use href="#board"/></svg>
+  <svg class="chemNet" viewBox="0 0 360 360" fill="none"><use href="#network"/></svg>
+  <svg class="chemNet opposite" viewBox="0 0 360 360" fill="none"><use href="#network"/></svg>
+</div>
+<div class="loginCard">
+<div class="art">
+<strong><i data-lucide="flask-conical"></i>Chem<span>Lab</span></strong>
+<div class="slogan">Khám phá thế giới<br><span>Hóa học</span> cùng bạn.</div>
+<svg viewBox="0 0 500 350" aria-hidden="true">
+<defs>
+<linearGradient id="crystal"><stop stop-color="#a7fffc" stop-opacity=".5"/><stop offset=".18" stop-color="white" stop-opacity=".18"/><stop offset=".48" stop-color="#a7fffc" stop-opacity=".03"/><stop offset=".85" stop-color="#b7fff8" stop-opacity=".24"/><stop offset="1" stop-color="white" stop-opacity=".6"/></linearGradient>
+<linearGradient id="fluid" x2=".3" y2="1"><stop stop-color="#a0ffda"/><stop offset=".45" stop-color="#14e7c9"/><stop offset="1" stop-color="#009fae"/></linearGradient>
+<radialGradient id="ball" cx=".3" cy=".25" r=".75"><stop stop-color="white"/><stop offset=".4" stop-color="#81ffea"/><stop offset="1" stop-color="#08acb5"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+<g id="mol"><path d="M-47 -22L0 0L34 -42M0 0L8 49" fill="none" stroke="#a2f9ff" stroke-width="5"/><g fill="url(#ball)"><circle r="18"/><circle cx="-47" cy="-22" r="11"/><circle cx="34" cy="-42" r="14"/><circle cx="8" cy="49" r="10"/></g></g>
+</defs>
+<g class="orbits" fill="none" stroke="#aefff6" opacity=".32"><ellipse cx="250" cy="204" rx="222" ry="67" transform="rotate(-17 250 204)" stroke-dasharray="5 5"/><ellipse cx="250" cy="198" rx="218" ry="69" transform="rotate(23 250 198)"/></g>
+<ellipse cx="250" cy="313" rx="145" ry="13" fill="#06ffdb" opacity=".38" filter="url(#glow)"/>
+<g class="drift"><use href="#mol" transform="translate(93 112) rotate(-25) scale(.83)"/></g><g class="drift reverse"><use href="#mol" transform="translate(414 233) rotate(40) scale(.7)"/></g><g class="flaskArt">
+<g stroke="#c4fffa" stroke-width="3" fill="url(#crystal)">
+<path d="M215 61v85L130 266Q102 312 184 315H316Q398 312 370 266L285 146V61Z"/>
+<rect x="202" y="44" width="96" height="24" rx="12"/></g>
+<clipPath id="insideGlass"><path d="M207 168L137 272Q117 306 194 306H306Q383 306 363 272L293 168Z"/></clipPath>
+<g clip-path="url(#insideGlass)">
+<path class="wave backWave" fill="#bafff0" d="M-10 201q35 -21 70 0t70 0t70 0t70 0t70 0t70 0t70 0t70 0V320H-10Z"/>
+<path class="wave" fill="url(#fluid)" d="M0 205q35 19 70 0t70 0t70 0t70 0t70 0t70 0t70 0t70 0V320H0Z"/>
+<g class="effervescence" fill="#ecfffd"><circle cx="185" cy="296" r="1" style="animation-delay:-0.0s;animation-duration:2.0s"/><circle cx="228" cy="296" r="2" style="animation-delay:-0.39s;animation-duration:2.38s"/><circle cx="271" cy="296" r="3" style="animation-delay:-0.78s;animation-duration:2.76s"/><circle cx="314" cy="296" r="4" style="animation-delay:-1.17s;animation-duration:3.14s"/><circle cx="227" cy="296" r="1" style="animation-delay:-1.56s;animation-duration:3.52s"/><circle cx="270" cy="296" r="2" style="animation-delay:-1.9500000000000002s;animation-duration:2.0s"/><circle cx="313" cy="296" r="3" style="animation-delay:-2.34s;animation-duration:2.38s"/><circle cx="226" cy="296" r="4" style="animation-delay:-2.73s;animation-duration:2.76s"/><circle cx="269" cy="296" r="1" style="animation-delay:-3.12s;animation-duration:3.14s"/><circle cx="312" cy="296" r="2" style="animation-delay:-3.5100000000000002s;animation-duration:3.52s"/><circle cx="225" cy="296" r="3" style="animation-delay:-3.9000000000000004s;animation-duration:2.0s"/><circle cx="268" cy="296" r="4" style="animation-delay:-4.29s;animation-duration:2.38s"/><circle cx="311" cy="296" r="1" style="animation-delay:-4.68s;animation-duration:2.76s"/><circle cx="224" cy="296" r="2" style="animation-delay:-5.07s;animation-duration:3.14s"/><circle cx="267" cy="296" r="3" style="animation-delay:-5.46s;animation-duration:3.52s"/><circle cx="310" cy="296" r="4" style="animation-delay:-5.8500000000000005s;animation-duration:2.0s"/></g></g>
+<path stroke="white" opacity=".65" stroke-width="7" stroke-linecap="round" fill="none" d="M228 80V150L150 263M301 192l32 45"/>
+<g fill="url(#ball)" class="float"><circle cx="266" cy="148" r="10"/><circle cx="243" cy="123" r="6"/><circle cx="254" cy="88" r="4"/><circle cx="242" cy="19" r="10"/><circle cx="271" cy="31" r="5"/><circle cx="225" cy="249" r="13"/><circle cx="275" cy="267" r="8"/><circle cx="283" cy="238" r="5"/></g>
+</g><path class="twinkle" fill="#fff" d="M375 60l4 15 15 4-15 4-4 15-4-15-15-4 15-4ZM81 236l3 10 10 3-10 3-3 10-3-10-10-3 10-3Z"/>
+</svg></div>
+<form id="signin">
+<div class="intro">PHÒNG THÍ NGHIỆM ẢO</div>
+<h1>Đăng nhập</h1>
+<p>Chào mừng bạn đến với ChemLab!</p>
+<label for="username">Tên tài khoản</label>
+<div class="field"><i data-lucide="user-round"></i><input id="username" autocomplete="username" placeholder="Nhập tên tài khoản" required></div>
+<label for="password">Mật khẩu</label>
+<div class="field"><i data-lucide="lock-keyhole"></i><input id="password" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required><button type="button" aria-label="Hiện mật khẩu" id="reveal"><i data-lucide="eye"></i></button></div>
+<div role="alert" id="loginError"></div>
+<button class="primary">Đăng nhập <i data-lucide="arrow-right"></i></button>
+</form>
+</div></div>
+<header><nav><strong><span data-lucide="flask-conical"></span>Chem<span>Lab</span></strong><button class="active" onclick="returnHome()"><i data-lucide="microscope"></i>Trang chủ</button><button onclick="library()"><i data-lucide="library"></i>Thư viện</button><button onclick="ReferenceModal()"><i data-lucide="grid-3x3"></i>Bảng tuần hoàn</button><button onclick="help()"><i data-lucide="circle-help"></i>Hướng dẫn</button><button id="logout" title="Đăng xuất"><i data-lucide="log-out"></i>Đăng xuất</button></nav></header>
+<main><div id="catalog"></div><div id="workspace" hidden><div id="heading"></div><section><article><div id="scene"></div><div id="equation"></div></article><aside><div id="tabs"></div><div id="panel"></div></aside></section></div></main>
+<dialog></dialog>
+<script src="lucide.min.js"></script><script src="atoms.js"></script><script src="data.js"></script><script src="activities.js"></script><script src="artwork.js"></script><script src="catalog.js"></script><script src="visual.js"></script><script src="scene.js"></script><script src="app.js"></script></body></html>

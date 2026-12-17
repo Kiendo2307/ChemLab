@@ -1,0 +1,19 @@
+{
+  "name": "chemlab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.html",
+  "scripts": {
+    "test": "node balance.cjs && node test.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  },
+  "dependencies": {
+    "lucide": "^1.93.0"
+  }
+}
